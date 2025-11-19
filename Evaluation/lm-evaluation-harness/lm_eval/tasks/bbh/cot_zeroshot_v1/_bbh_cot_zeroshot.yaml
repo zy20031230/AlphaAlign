@@ -1,0 +1,36 @@
+group: bbh_cot_zeroshot_v1
+task:
+  - bbh_cot_zeroshot_v1_boolean_expressions
+  - bbh_cot_zeroshot_v1_causal_judgement
+  - bbh_cot_zeroshot_v1_date_understanding
+  - bbh_cot_zeroshot_v1_disambiguation_qa
+  - bbh_cot_zeroshot_v1_dyck_languages
+  - bbh_cot_zeroshot_v1_formal_fallacies
+  - bbh_cot_zeroshot_v1_geometric_shapes
+  - bbh_cot_zeroshot_v1_hyperbaton
+  - bbh_cot_zeroshot_v1_logical_deduction_five_objects
+  - bbh_cot_zeroshot_v1_logical_deduction_seven_objects
+  - bbh_cot_zeroshot_v1_logical_deduction_three_objects
+  - bbh_cot_zeroshot_v1_movie_recommendation
+  - bbh_cot_zeroshot_v1_multistep_arithmetic_two
+  - bbh_cot_zeroshot_v1_navigate
+  - bbh_cot_zeroshot_v1_object_counting
+  - bbh_cot_zeroshot_v1_penguins_in_a_table
+  - bbh_cot_zeroshot_v1_reasoning_about_colored_objects
+  - bbh_cot_zeroshot_v1_ruin_names
+  - bbh_cot_zeroshot_v1_salient_translation_error_detection
+  - bbh_cot_zeroshot_v1_snarks
+  - bbh_cot_zeroshot_v1_sports_understanding
+  - bbh_cot_zeroshot_v1_temporal_sequences
+  - bbh_cot_zeroshot_v1_tracking_shuffled_objects_five_objects
+  - bbh_cot_zeroshot_v1_tracking_shuffled_objects_seven_objects
+  - bbh_cot_zeroshot_v1_tracking_shuffled_objects_three_objects
+  - bbh_cot_zeroshot_v1_web_of_lies
+  - bbh_cot_zeroshot_v1_word_sorting
+aggregate_metric_list:
+  - metric: exact_match
+    aggregation: mean
+    weight_by_size: true
+    filter_list: flexible-extract
+metadata:
+  version: 3.0
